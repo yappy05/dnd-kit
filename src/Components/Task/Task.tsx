@@ -3,7 +3,7 @@ import type { TaskType } from "../Column/Column.tsx";
 import { useSortable } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
 
-const Task = ({ id, title }: TaskType) => {
+const Task = ({ id, title, columnId }: TaskType) => {
   const {
     attributes,
     listeners,

@@ -3,12 +3,25 @@
   border-radius: 5px;
   box-shadow: rgba(0, 0, 0, 0.16) 0 1px 4px;
   width: 100%;
-  padding: 20px;
+  padding: 20px 30px;
   display: flex;
   align-items: center;
   justify-content: flex-start;
   gap: 20px;
   touch-action: none;
+  cursor: grab;
+  user-select: none;
+  transition: all 0.2s ease;
+}
+
+.task:active {
+  cursor: grabbing;
+}
+
+.task.isDragging {
+  opacity: 0.5;
+  transform: rotate(5deg);
+  box-shadow: rgba(0, 0, 0, 0.3) 0 5px 15px;
 }
 
 .checkbox {
